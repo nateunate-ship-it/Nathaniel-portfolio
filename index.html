@@ -1,0 +1,549 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Nathaniel Uwagbai | Portfolio</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+    <div class="container">
+        <a class="navbar-brand fw-bold" href="#home">Nathaniel.</a>
+
+        <button class="navbar-toggler" type="button"
+            data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                <li class="nav-item"><a class="nav-link" href="#education">Education</a></li>
+                <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+                <li class="nav-item"><a class="nav-link" href="#experience">Experience</a></li>
+                <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+                <li class="nav-item">
+                     <a class="nav-link" href="#achievements">Achievements</a>
+                <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- HERO SECTION -->
+<section id="home" class="hero-section">
+    <div class="container">
+        <div class="row align-items-center min-vh-100">
+         
+    <div class="col-lg-7">
+    <p class="hero-intro" id="dynamicGreeting"></p>
+
+    <h1>
+        Nathaniel <span>Uwagbai</span>
+    </h1>
+
+    <h3>
+        <span id="typingText">IT Management Student</span>
+    </h3>
+
+    <p class="hero-description">
+        Final-year IT Management student at Technological
+        University Dublin, with practical experience in
+        cloud computing, networking, data analytics and
+        information systems.
+
+        Passionate about using technology to solve
+        business problems and improve IT operations.
+    </p>
+
+   
+<div class="hero-buttons">
+
+    <a href="#projects" class="btn btn-primary">
+        Explore My Projects
+    </a>
+
+    <a href="#contact" class="btn btn-outline-light">
+        Get In Touch
+    </a>
+
+    <a href="CV-NathanielUwagbai.pdf"
+       class="btn btn-cv"
+       download>
+        <i class="bi bi-download"></i> Download My CV
+    </a>
+
+</div>
+
+</div>
+
+<div class="col-lg-5 text-center mt-5 mt-lg-0">
+    <div class="profile-placeholder">
+        <span>NU</span>
+        <div class="profile-caption">IT MANAGEMENT</div>
+    </div>
+</div>
+
+            
+
+        </div>
+    </div>
+</section>
+
+<!-- ABOUT ME -->
+<section id="about" class="content-section">
+    <div class="container">
+        <h2 class="section-title">About Me</h2>
+
+        <p>
+            I am a Fourth-year IT Management student at Technological
+            University Dublin. I have a strong interest in how
+            technology can improve business operations and solve
+            real-world problems.
+        </p>
+
+        <p>
+            Throughout my studies, I have developed practical
+            experience in programming, database management,
+            networking, cloud computing and data analysis.
+            I enjoy learning new technologies, working on projects
+            and developing my technical and communication skills.
+        </p>
+    </div>
+</section>
+
+<!-- EDUCATION -->
+<section id="education" class="content-section alternate-section">
+    <div class="container">
+        <h2 class="section-title">Education</h2>
+
+        <div class="info-card">
+            <h4>Technological University Dublin</h4>
+            <p class="highlight-text">IT Management</p>
+            <p>Fourth Year Undergraduate Student</p>
+            <p>
+                Relevant subjects include Cloud Computing,
+                Data Visualisation, Networking, Database Management,
+                Operating Systems and IT Service Management.
+            </p>
+        </div>
+
+        <h4 class="mt-4">Academic Performance</h4>
+        <p>
+            My academic modules cover technical development,
+            information systems and business technology.
+        </p>
+        <p class="small text-secondary">
+            Module grades will be added once final results are confirmed.
+        </p>
+    </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects" class="content-section">
+    <div class="container">
+        <div class="mb-4">
+    <input
+        type="text"
+        id="projectSearch"
+        class="form-control"
+        placeholder="Search my projects..."
+        oninput="searchProjects()">
+</div>
+
+        <div class="row g-4">
+
+<!-- PROJECT 1 -->
+<div class="col-md-6 col-lg-4">
+    <div class="project-card">
+        <span class="project-tag">Networking & Security</span>
+        <h4>Distributed File System</h4>
+        <p>
+            Developed a distributed file system project
+            focusing on secure authentication and file sharing.
+        </p>
+        <hr>
+        <p><strong>Technologies:</strong></p>
+        <p>Kerberos, File Locking, Server Replication</p>
+        <p class="project-detail">
+            Explored secure access, file management and
+            synchronisation between systems.
+        </p>
+    </div>
+</div>
+
+<!-- PROJECT 2 -->
+<div class="col-md-6 col-lg-4">
+    <div class="project-card">
+        <span class="project-tag">Internet of Things</span>
+        <h4>Luggage Tracking System</h4>
+        <p>
+            Worked on an IoT-based luggage tracking system
+            using connected sensors and messaging.
+        </p>
+        <hr>
+        <p><strong>Technologies:</strong></p>
+        <p>MQTT, Sensors, Database</p>
+        <p class="project-detail">
+            Explored communication between devices and
+            recording tracking events in a database.
+        </p>
+    </div>
+</div>
+
+<!-- PROJECT 3 -->
+<div class="col-md-6 col-lg-4">
+    <div class="project-card">
+        <span class="project-tag">Database Management</span>
+        <h4>Database Redesign</h4>
+        <p>
+            Worked on designing and improving a database
+            for a business-based scenario.
+        </p>
+        <hr>
+        <p><strong>Technologies:</strong></p>
+        <p>SQL, Oracle, Database Design</p>
+        <p class="project-detail">
+            Applied database concepts to organise information
+            and improve data management.
+        </p>
+    </div>
+</div>
+
+<!-- PROJECT 4 -->
+<div class="col-md-6 col-lg-4">
+    <div class="project-card">
+        <span class="project-tag">Data Analytics</span>
+        <h4>NBA Data Visualisation</h4>
+        <p>
+            Created an interactive Tableau dashboard
+            analysing NBA player performance.
+        </p>
+        <hr>
+        <p><strong>Technologies:</strong></p>
+        <p>Tableau, Data Analysis</p>
+        <p class="project-detail">
+            Analysed scoring, rebounds and assists using
+            interactive charts, filters and comparisons.
+        </p>
+    </div>
+</div>
+
+<!-- PROJECT 5 -->
+<div class="col-md-6 col-lg-4">
+    <div class="project-card">
+        <span class="project-tag">Machine Learning</span>
+        <h4>Deep Learning Classification</h4>
+        <p>
+            Developed an artificial neural network
+            for a multi-class classification task.
+        </p>
+        <hr>
+        <p><strong>Technologies:</strong></p>
+        <p>Python, TensorFlow, Google Colab</p>
+        <p class="project-detail">
+            Worked with training, validation and testing
+            datasets to evaluate model performance.
+        </p>
+    </div>
+</div>
+
+<!-- PROJECT 6 -->
+<div class="col-md-6 col-lg-4">
+    <div class="project-card">
+        <span class="project-tag">Cloud Infrastructure</span>
+        <h4>Private Cloud Storage</h4>
+        <p>
+            Evaluated private cloud storage solutions
+            through virtual machine environments.
+        </p>
+        <hr>
+        <p><strong>Technologies:</strong></p>
+        <p>TrueNAS, Rockstor, VirtualBox</p>
+        <p class="project-detail">
+            Compared storage management, file sharing,
+            configuration and system administration.
+        </p>
+    </div>
+</div>
+
+
+            
+            </div>
+
+            <div class="col-md-6 col-lg-4">
+                <div class="project-card">
+                    <h4>Database Redesign</h4>
+                    <p>
+                        Worked on redesigning a database system
+                        based on a food ordering business scenario.
+                    </p>
+                    <span class="project-tag">SQL</span>
+                    <span class="project-tag">Databases</span>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4">
+                <div class="project-card">
+                    <h4>NBA Data Visualisation</h4>
+                    <p>
+                        Analysed basketball data and created
+                        interactive visualisations and dashboards.
+                    </p>
+                    <span class="project-tag">Tableau</span>
+                    <span class="project-tag">Data Analytics</span>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4">
+                <div class="project-card">
+                    <h4>Deep Learning Classification</h4>
+                    <p>
+                        Investigated machine learning models,
+                        training processes and model performance.
+                    </p>
+                    <span class="project-tag">Python</span>
+                    <span class="project-tag">Machine Learning</span>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4">
+                <div class="project-card">
+                    <h4>Private Cloud Storage</h4>
+                    <p>
+                        Evaluated Rockstor and TrueNAS for virtualised
+                        storage, file sharing and system administration.
+                    </p>
+                    <span class="project-tag">Cloud</span>
+                    <span class="project-tag">Virtualisation</span>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section id="experience" class="content-section alternate-section">
+    <div class="container">
+        <h2 class="section-title">Work Experience</h2>
+
+        <div class="info-card">
+            <h4>Sales Assistant</h4>
+            <p class="highlight-text">Part-Time Employment</p>
+
+            <p>
+                Developed customer service, communication,
+                teamwork and problem-solving skills while
+                working in a retail environment.
+            </p>
+
+            <ul>
+                <li>Assisted customers with enquiries.</li>
+                <li>Worked effectively as part of a team.</li>
+                <li>Handled daily responsibilities in a busy environment.</li>
+                <li>Developed time management and organisation skills.</li>
+            </ul>
+        </div>
+    </div>
+</section>
+
+
+<!-- SKILLS -->
+<section id="skills" class="content-section">
+    <div class="container">
+
+        <h2 class="section-title">Technical Skills</h2>
+
+        <p class="skills-intro">
+            Technical knowledge and practical skills developed
+            through academic projects and hands-on experience.
+        </p>
+
+        <div class="row g-4">
+
+            <div class="col-md-6 col-lg-4">
+                <div class="skill-card">
+                    <h4>Programming & Development</h4>
+                    <p>HTML, CSS, JavaScript, Python</p>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4">
+                <div class="skill-card">
+                    <h4>Cloud Computing</h4>
+                    <p>AWS, Microsoft Azure, Virtual Machines</p>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4">
+                <div class="skill-card">
+                    <h4>Networking & Security</h4>
+                    <p>Cisco, Packet Tracer, TCP/IP, Linux</p>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4">
+                <div class="skill-card">
+                    <h4>Database Management</h4>
+                    <p>SQL, Oracle 11g, Database Design</p>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4">
+                <div class="skill-card">
+                    <h4>Data Analytics</h4>
+                    <p>Tableau, Excel, Python, Jupyter</p>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4">
+                <div class="skill-card">
+                    <h4>IT Infrastructure</h4>
+                    <p>VirtualBox, Hyper-V, Windows Server, TrueNAS</p>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+<!-- ACHIEVEMENTS -->
+<section id="achievements" class="content-section">
+    <div class="container">
+        <h2 class="section-title">Achievements & Development</h2>
+
+        <div class="row g-4">
+
+            <div class="col-md-6 col-lg-4">
+                <div class="project-card">
+                    <h4>Academic Development</h4>
+                    <p>
+                        Developed knowledge across IT Management,
+                        networking, databases, cloud computing
+                        and information systems through my studies
+                        at TU Dublin.
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4">
+                <div class="project-card">
+                    <h4>Technical Projects</h4>
+                    <p>
+                        Gained practical experience through
+                        college projects involving distributed
+                        systems, IoT, databases and cloud storage.
+                    </p>
+                </div>
+            </div>
+
+            <div class="col-md-6 col-lg-4">
+                <div class="project-card">
+                    <h4>Data Analytics</h4>
+                    <p>
+                        Developed experience analysing data
+                        and presenting findings through Python,
+                        Tableau and interactive visualisations.
+                    </p>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+<!-- CONTACT -->
+<section id="contact" class="content-section alternate-section">
+    <div class="container text-center">
+        <h2 class="section-title">Get In Touch</h2>
+
+        <p>
+            I am always interested in learning, collaborating
+            and exploring new opportunities in technology.
+        </p>
+
+        <button class="btn btn-primary mt-3"
+            data-bs-toggle="modal"
+            data-bs-target="#contactModal">
+            View Contact Information
+        </button>
+    </div>
+</section>
+
+<!-- CONTACT MODAL -->
+<div class="modal fade" id="contactModal" tabindex="-1">
+    <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title">Contact Nathaniel</h5>
+                <button type="button" class="btn-close"
+                    data-bs-dismiss="modal"></button>
+            </div>
+
+            <div class="modal-body">
+                <p>Email: nateunate@gmail.com</p>
+                <p>Location: Ireland</p>
+            </div>
+
+            <div class="modal-footer">
+                <button class="btn btn-secondary"
+                    data-bs-dismiss="modal">Close</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- HOBBIES -->
+<section id="hobbies" class="content-section">
+    <div class="container text-center">
+        <h2 class="section-title">Hobbies & Interests</h2>
+
+        <div class="row g-3">
+            <div class="col-md-3">
+                <div class="skill-card">Basketball</div>
+            </div>
+
+            <div class="col-md-3">
+                <div class="skill-card">Fitness & Gym</div>
+            </div>
+
+            <div class="col-md-3">
+                <div class="skill-card">Gaming</div>
+            </div>
+
+            <div class="col-md-3">
+                <div class="skill-card">Technology</div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer text-center">
+    <p>© 2026 Nathaniel Uwagbai. All Rights Reserved.</p>
+    <a href="#home">Back to Top ↑</a>
+</footer>
+
+<!-- Bootstrap JavaScript -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+<!-- Custom JavaScript -->
+<script src="script.js"></script>
+
+</body>
+</html>
